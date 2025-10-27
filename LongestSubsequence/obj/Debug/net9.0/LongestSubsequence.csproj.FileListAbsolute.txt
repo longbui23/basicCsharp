@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/bin/Debug/net9.0/LongestSubsequence
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/bin/Debug/net9.0/LongestSubsequence.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/bin/Debug/net9.0/LongestSubsequence.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/bin/Debug/net9.0/LongestSubsequence.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/bin/Debug/net9.0/LongestSubsequence.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/refint/LongestSubsequence.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/LongestSubsequence.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/LongestSubsequence/obj/Debug/net9.0/ref/LongestSubsequence.dll

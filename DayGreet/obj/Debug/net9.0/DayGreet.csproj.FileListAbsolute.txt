@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/bin/Debug/net9.0/DayGreet
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/bin/Debug/net9.0/DayGreet.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/bin/Debug/net9.0/DayGreet.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/bin/Debug/net9.0/DayGreet.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/bin/Debug/net9.0/DayGreet.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/refint/DayGreet.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/DayGreet.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/DayGreet/obj/Debug/net9.0/ref/DayGreet.dll

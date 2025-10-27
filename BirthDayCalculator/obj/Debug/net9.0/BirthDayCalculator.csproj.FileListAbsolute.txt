@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/bin/Debug/net9.0/BirthDayCalculator
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/bin/Debug/net9.0/BirthDayCalculator.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/bin/Debug/net9.0/BirthDayCalculator.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/bin/Debug/net9.0/BirthDayCalculator.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/bin/Debug/net9.0/BirthDayCalculator.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/refint/BirthDayCalculator.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/BirthDayCalculator.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/BirthDayCalculator/obj/Debug/net9.0/ref/BirthDayCalculator.dll

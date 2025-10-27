@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/bin/Debug/net9.0/02
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/bin/Debug/net9.0/02.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/bin/Debug/net9.0/02.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/bin/Debug/net9.0/02.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/bin/Debug/net9.0/02.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/refint/02.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/02.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/02UnderstandingTypes/obj/Debug/net9.0/ref/02.dll

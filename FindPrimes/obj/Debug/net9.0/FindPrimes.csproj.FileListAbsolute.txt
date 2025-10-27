@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/bin/Debug/net9.0/FindPrimes
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/bin/Debug/net9.0/FindPrimes.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/bin/Debug/net9.0/FindPrimes.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/bin/Debug/net9.0/FindPrimes.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/bin/Debug/net9.0/FindPrimes.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/refint/FindPrimes.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/FindPrimes.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/FindPrimes/obj/Debug/net9.0/ref/FindPrimes.dll

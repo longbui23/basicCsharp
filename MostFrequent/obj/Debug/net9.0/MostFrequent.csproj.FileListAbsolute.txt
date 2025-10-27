@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/bin/Debug/net9.0/MostFrequent
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/bin/Debug/net9.0/MostFrequent.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/bin/Debug/net9.0/MostFrequent.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/bin/Debug/net9.0/MostFrequent.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/bin/Debug/net9.0/MostFrequent.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/refint/MostFrequent.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/MostFrequent.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/MostFrequent/obj/Debug/net9.0/ref/MostFrequent.dll

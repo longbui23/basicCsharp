@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/bin/Debug/net9.0/Palindrome
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/bin/Debug/net9.0/Palindrome.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/bin/Debug/net9.0/Palindrome.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/bin/Debug/net9.0/Palindrome.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/bin/Debug/net9.0/Palindrome.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/refint/Palindrome.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/Palindrome.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/Palindrome/obj/Debug/net9.0/ref/Palindrome.dll

@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/bin/Debug/net9.0/RotateArray
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/bin/Debug/net9.0/RotateArray.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/bin/Debug/net9.0/RotateArray.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/bin/Debug/net9.0/RotateArray.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/bin/Debug/net9.0/RotateArray.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/refint/RotateArray.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/RotateArray.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/RotateArray/obj/Debug/net9.0/ref/RotateArray.dll

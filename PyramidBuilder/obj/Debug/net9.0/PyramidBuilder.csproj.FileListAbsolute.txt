@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/bin/Debug/net9.0/PyramidBuilder
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/bin/Debug/net9.0/PyramidBuilder.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/bin/Debug/net9.0/PyramidBuilder.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/bin/Debug/net9.0/PyramidBuilder.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/bin/Debug/net9.0/PyramidBuilder.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/refint/PyramidBuilder.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/PyramidBuilder.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/PyramidBuilder/obj/Debug/net9.0/ref/PyramidBuilder.dll

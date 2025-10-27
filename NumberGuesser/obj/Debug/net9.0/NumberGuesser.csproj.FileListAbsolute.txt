@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/bin/Debug/net9.0/NumberGuesser
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/bin/Debug/net9.0/NumberGuesser.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/bin/Debug/net9.0/NumberGuesser.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/bin/Debug/net9.0/NumberGuesser.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/bin/Debug/net9.0/NumberGuesser.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/refint/NumberGuesser.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/NumberGuesser.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/NumberGuesser/obj/Debug/net9.0/ref/NumberGuesser.dll

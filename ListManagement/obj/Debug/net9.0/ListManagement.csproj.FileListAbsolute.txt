@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/bin/Debug/net9.0/ListManagement
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/bin/Debug/net9.0/ListManagement.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/bin/Debug/net9.0/ListManagement.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/bin/Debug/net9.0/ListManagement.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/bin/Debug/net9.0/ListManagement.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/refint/ListManagement.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ListManagement.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/ListManagement/obj/Debug/net9.0/ref/ListManagement.dll

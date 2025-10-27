@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/bin/Debug/net9.0/hackername
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/bin/Debug/net9.0/hackername.deps.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/bin/Debug/net9.0/hackername.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/bin/Debug/net9.0/hackername.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/bin/Debug/net9.0/hackername.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/refint/hackername.dll
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.pdb
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/hackername.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/basicCsharp/hackername/obj/Debug/net9.0/ref/hackername.dll
